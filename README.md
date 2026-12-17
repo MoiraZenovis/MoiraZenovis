@@ -39,6 +39,16 @@ PS1-style 3D kits:
 - [**NIGHT REFILL**](https://payhip.com/b/OuYcD) ($4.99): 24-hour pharmacy, 35 models. [Free sampler](https://payhip.com/b/NzlJd).
 - [**Last Car: Terminus**](https://moirazenovis.itch.io/last-car-terminus): free spot-the-anomaly horror game you play in the browser.
 
+Godot effects, 3D models and textures, each with a free edition:
+
+| Pack | What it is | Price | Free |
+|---|---|---|---|
+| [LOWBURN](https://payhip.com/b/bwEaN) | 38 retro PSX-style effects for Godot 4 (fire, smoke, sparks, horror) | $7.99 | [Lite](https://payhip.com/b/c6ywi) |
+| [Tapehall](https://payhip.com/b/V0GhQ) | Camcorder display and VHS tape shaders for Godot 4 | $9.99 | [Lite](https://payhip.com/b/0WteH) |
+| [FIVE FORGES](https://payhip.com/b/qTcXm) | 40 tiered stylized weapons, GLB, FBX and OBJ | $11.99 | [Lite](https://payhip.com/b/XiNux) |
+| [NIPA](https://payhip.com/b/Webz9) | 32 seamless tropical PBR materials, 2K and 1K | $7.99 | [Lite](https://payhip.com/b/DBhXf) |
+| [SKYGLOW](https://payhip.com/b/qN6J4) | 27 night skyboxes, 4K panoramas, cube maps and PSX versions | $5.99 | [Sampler](https://payhip.com/b/cZxTU) |
+
 ## Code
 
 - [**signal-viz**](https://github.com/MoiraZenovis/signal-viz): one command to clean, measure and plot multichannel voltage recordings (ECG-style CSV): filtering, beat detection, power spectra and an interactive view. Demonstrated on synthetic data.
