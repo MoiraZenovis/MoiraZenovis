@@ -51,6 +51,7 @@ Godot effects, 3D models and textures, each with a free edition:
 
 ## Code
 
+- [**Galamay**](https://github.com/VoxDroid/Galamay) by VoxDroid: free, open-source desktop app and browser extension that lets the web AI chats you already use (ChatGPT, Gemini and others) work on your computer: files, commands, Blender, Roblox Studio and any MCP server. It asks you first, and every file change can be undone.
 - [**signal-viz**](https://github.com/MoiraZenovis/signal-viz): one command to clean, measure and plot multichannel voltage recordings (ECG-style CSV): filtering, beat detection, power spectra and an interactive view. Demonstrated on synthetic data.
 
 Planning tools and estimates only, not tax advice.
