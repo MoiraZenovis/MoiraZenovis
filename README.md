@@ -1,8 +1,10 @@
+[![A small PS1-style shop at night, with a counter that says MOIRA. The clock on the wall quietly changes to one with 13 hours.](banner.gif)](https://moirazenovis.github.io/)
+
 # Moira
 
 Small, careful tools for freelancers and indie game developers: tax spreadsheets, a free estimated-tax calculator, 2D game assets, PS1-style 3D kits, Roblox and Ren'Py toolkits, and data-visualisation code. Every number is checked against its primary source, and every release goes through automated tests and a visual review before it ships.
 
-**Site:** [moirazenovis.github.io](https://moirazenovis.github.io/) · **Shop:** [payhip.com/moirazenovis](https://payhip.com/moirazenovis) · [itch.io](https://moirazenovis.itch.io/)
+**Site:** [moirazenovis.github.io](https://moirazenovis.github.io/) (walk into the shop above and find what changed) · **Shop:** [payhip.com/moirazenovis](https://payhip.com/moirazenovis) · [itch.io](https://moirazenovis.itch.io/)
 
 ## For freelancers
 
