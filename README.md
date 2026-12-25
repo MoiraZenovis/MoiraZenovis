@@ -6,6 +6,8 @@ Small, careful tools for freelancers and indie game developers: tax spreadsheets
 
 **Site:** [moirazenovis.github.io](https://moirazenovis.github.io/) (walk into the shop above and find what changed) · **Shop:** [payhip.com/moirazenovis](https://payhip.com/moirazenovis) · [itch.io](https://moirazenovis.itch.io/)
 
+**New videos most days:** [YouTube](https://www.youtube.com/@MoiraZenovis) · [TikTok](https://www.tiktok.com/@moira.zenovis) · [Instagram](https://www.instagram.com/moirazenovis/) · [Facebook](https://www.facebook.com/profile.php?id=61598220173722) · [Bluesky](https://bsky.app/profile/moirazenovis.bsky.social) · [X](https://x.com/moirazenovis) · [Mastodon](https://mastodon.social/@moirazenovis)
+
 ## For freelancers
 
 - [**Quarterly**](https://moirazenovis.github.io/quarterly/): free 2027 estimated-tax calculator for 1099 freelancers and contractors. It runs in the browser, and nothing you type leaves the page.
@@ -40,6 +42,7 @@ PS1-style 3D kits:
 - [**SPIN CYCLE**](https://payhip.com/b/i7ZHc) ($4.99): 24-hour laundromat, 35 models. [Free sampler](https://payhip.com/b/BfFek).
 - [**NIGHT REFILL**](https://payhip.com/b/OuYcD) ($4.99): 24-hour pharmacy, 35 models. [Free sampler](https://payhip.com/b/NzlJd).
 - [**Last Car: Terminus**](https://moirazenovis.itch.io/last-car-terminus): free spot-the-anomaly horror game you play in the browser.
+- Two more free browser games made with these packs, for keyboard and mouse: [**Last Order, 3:33**](https://moirazenovis.github.io/games/last-order/) (horror) and [**Graveyard Shift**](https://moirazenovis.github.io/games/graveyard-shift/) (factory defence).
 
 Godot effects, 3D models and textures, each with a free edition:
 
